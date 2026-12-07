@@ -45,20 +45,20 @@ Total Time: 406 hrs 11 mins
 <!--START_SECTION:WakaLast30Days-->
 
 ```txt
-From: 04 November 2026 - To: 04 December 2026
+From: 05 November 2026 - To: 05 December 2026
 
-Total Time: 56 hrs 54 mins
+Total Time: 53 hrs 51 mins
 
-Java              34 hrs 7 mins         █████████████▒░░░░░░░░░░░   53.39 %
-Other             7 hrs 1 min           ██▓░░░░░░░░░░░░░░░░░░░░░░   10.99 %
-SQL               6 hrs 38 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.38 %
-GitIgnore file    3 hrs 3 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   04.77 %
-Markdown          2 hrs 48 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 %
-Go                1 hr 45 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.75 %
-XML               1 hr 42 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.67 %
-CSS               1 hr 26 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.26 %
-Python            59 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.54 %
-Properties        47 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.23 %
+Java              31 hrs                ████████████▓░░░░░░░░░░░░   51.15 %
+Other             6 hrs 44 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   11.14 %
+SQL               6 hrs 18 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.41 %
+GitIgnore file    3 hrs 3 mins          █▒░░░░░░░░░░░░░░░░░░░░░░░   05.04 %
+Markdown          2 hrs 48 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.64 %
+Go                1 hr 45 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.90 %
+CSS               1 hr 26 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.38 %
+Java Properties   1 hr 9 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.91 %
+XML               1 hr 9 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.91 %
+Python            59 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.62 %
 ```
 
 <!--END_SECTION:WakaLast30Days-->
