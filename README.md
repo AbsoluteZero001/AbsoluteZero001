@@ -32,7 +32,7 @@
 <!--START_SECTION:WakaTotal-->
 
 ```txt
-From: 14 October 2025 - To: 05 December 2026
+From: 14 October 2025 - To: 06 December 2026
 
 Total Time: 406 hrs 11 mins
 ```
